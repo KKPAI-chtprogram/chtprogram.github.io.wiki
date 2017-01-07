@@ -117,6 +117,7 @@ Initiating fundraising activities in soliciting or submitting project proposals 
 **DONATION APPEAL**
 **For**
 **Community Housing and Training (CHT) Programs & Projects**
+
 Dear Friends:
  
 Greetings of PEACE.
