@@ -1,7 +1,6 @@
-Welcome to the chtprogram.github.io wiki!
+# **Welcome to the chtprogram.github.io wiki**!
 # **Community Housing and Training Program**
-
-**multifaceted, comprehensive and  innovative program**
+### a **multifaceted**, **comprehensive** and  **innovative** program
 ## **Program Summary**
 Kambantangan Sa Kapagongaya Peace Advocates, Inc. through its Community Housing and Training (CHT) Program initiates a low-cost housing project in the targeted area at Barangay Tamontaka 5, Cotabato City for its homeless members mostly low-income earner families particularly the poor who were affected and displaced because of the armed conflict between the government troops and rebel groups, living with extended relatives and informal settlers residing in the highly congested poor areas which could hardly be called a homes in this city.
 
